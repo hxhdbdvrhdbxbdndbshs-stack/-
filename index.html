@@ -142,8 +142,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 .card p{margin:8px 0 0}
 .chat{
  background:#ffffff09;border:1px solid #ffffff16;
- padding:15px;margin:12px 0;
- border-radius:3px;
+ padding:15px;margin:12px 0;border-radius:3px;
 }
 .chat small{font-size:9px;color:var(--pink);letter-spacing:2px}
 .chat p{margin:8px 0 0}
@@ -200,29 +199,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  font:italic 24px/1.6 'Playfair Display';
  color:#eac8d1;margin:15px 0;
 }
-.musicbar{
- position:fixed;z-index:8;bottom:15px;left:50%;
- transform:translateX(-50%);
- width:min(410px,calc(100% - 35px));
- display:flex;align-items:center;gap:10px;
- padding:9px 12px;
- background:#10131cdd;border:1px solid #ffffff20;
- backdrop-filter:blur(16px);
-}
-.musicbtn{
- width:36px;height:36px;border:1px solid #d8bd8b66;
- background:transparent;color:var(--gold);border-radius:50%;
-}
-.musicinfo{min-width:0;flex:1}
-.musicinfo strong{font-size:10px;color:#e9d6bd;display:block}
-.musicinfo small{font-size:9px;color:#8d8790}
-.upload{
- font-size:10px;color:var(--gold);border:1px solid #d8bd8b66;
- padding:8px 10px;white-space:nowrap;
-}
-.upload input{display:none}
 .footer{font-size:9px;letter-spacing:3px;color:#8b8180;margin-top:20px}
-.music-space{height:54px;flex-shrink:0}
 @media(max-height:700px){
  .scene{justify-content:flex-start}
  .planet{width:115px;height:115px;margin-bottom:20px}
@@ -232,6 +209,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 </style>
 </head>
 <body>
+
 <canvas id="universe"></canvas>
 <div class="film"></div>
 <div class="ambient"></div>
@@ -243,7 +221,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 </header>
 <div class="progress"><div id="progress"></div></div>
 
-<!-- INTRO -->
 <section class="scene active center" id="s0">
  <div class="planet"></div>
  <div class="kicker">A STORY ABOUT A SECRET CRUSH</div>
@@ -255,7 +232,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <div class="footer">A LITTLE STORY OF FIRST LOVE</div>
 </section>
 
-<!-- CHAPTER 1 -->
 <section class="scene" id="s1">
  <div class="kicker">CHAPTER 01 — THE FIRST DAY</div>
  <h2>วันแรกที่ได้เจอ</h2>
@@ -267,7 +243,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(2)">จำวันนั้นได้ไหม →</button>
 </section>
 
-<!-- CHAPTER 2 -->
 <section class="scene" id="s2">
  <div class="kicker">CHAPTER 02 — SECRET GLANCES</div>
  <h2>แอบมองอยู่บ่อย ๆ</h2>
@@ -279,7 +254,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(3)">แล้วก็มีวันหนึ่ง... →</button>
 </section>
 
-<!-- CHAPTER 3 -->
 <section class="scene" id="s3">
  <div class="kicker">CHAPTER 03 — THE LITTLE MOMENT</div>
  <h2>วันที่เขาทักมา</h2>
@@ -295,12 +269,10 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(4)">อ่านข้อความต่อ →</button>
 </section>
 
-<!-- CHAPTER 4 -->
 <section class="scene" id="s4">
  <div class="kicker">CHAPTER 04 — THE NOTIFICATION</div>
  <h2>แค่ชื่อเขาก็ทำให้ยิ้ม</h2>
  <p>เคยไหม? กำลังทำอะไรอยู่ดี ๆ แล้วมีข้อความเด้งขึ้นมา</p>
- <p>พอเห็นชื่อคนคนนั้น เราก็รีบหยิบโทรศัพท์ขึ้นมาดูทันที</p>
  <div class="card">
   <small>YOUR PHONE · 22:06</small>
   <p id="typed">...</p>
@@ -309,7 +281,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(5)">ไปต่อกันเถอะ →</button>
 </section>
 
-<!-- CHAPTER 5 -->
 <section class="scene" id="s5">
  <div class="kicker">CHAPTER 05 — ALMOST CONFESSING</div>
  <h2>เกือบจะบอกไปแล้ว</h2>
@@ -323,7 +294,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(6)">ยังมีอีกเรื่องหนึ่ง →</button>
 </section>
 
-<!-- CHAPTER 6 -->
 <section class="scene" id="s6">
  <div class="kicker">CHAPTER 06 — WHAT IF</div>
  <h2>ถ้าเขารู้ขึ้นมาล่ะ?</h2>
@@ -336,7 +306,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  </div>
 </section>
 
-<!-- CHAPTER 7 -->
 <section class="scene center" id="s7">
  <div class="kicker">CHAPTER 07 — THE NIGHT SKY</div>
  <div class="planet"></div>
@@ -347,7 +316,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(8)">เปิดจดหมายที่ซ่อนไว้ →</button>
 </section>
 
-<!-- LETTER -->
 <section class="scene center" id="s8">
  <div class="kicker">CHAPTER 08 — A LETTER FOR YOU</div>
  <h2>จดหมายที่ไม่เคยส่ง</h2>
@@ -365,7 +333,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" id="letterButton" style="display:none" onclick="go(9)">หน้าต่อไป →</button>
 </section>
 
-<!-- CHAPTER 9 -->
 <section class="scene" id="s9">
  <div class="kicker">CHAPTER 09 — THE LAST QUESTION</div>
  <h2>แล้วคุณจะทำยังไงต่อ?</h2>
@@ -377,7 +344,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  </div>
 </section>
 
-<!-- ENDING -->
 <section class="scene center" id="s10">
  <div class="kicker">YOUR STORY — FINAL CHAPTER</div>
  <div class="planet"></div>
@@ -388,7 +354,6 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <button class="btn primary" onclick="go(11)">อ่านข้อความสุดท้าย →</button>
 </section>
 
-<!-- FINAL -->
 <section class="scene center" id="s11">
  <div class="kicker">END OF THIS LITTLE STORY</div>
  <h1>To <em>that</em><br>someone.</h1>
@@ -399,22 +364,8 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <div class="footer">FIRST LOVE, SECRETLY · THE END</div>
  <button class="btn" onclick="restart()">ย้อนกลับไปอ่านอีกครั้ง ↻</button>
 </section>
-<div class="music-space"></div>
-</main>
 
-<!-- MUSIC PLAYER -->
-<div class="musicbar">
- <button class="musicbtn" id="play" onclick="togglePlay()">▶</button>
- <div class="musicinfo">
-  <strong id="songname">YOUR SOUNDTRACK</strong>
-  <small id="songstatus">เลือกเพลงประกอบของคุณ</small>
- </div>
- <label class="upload">
-  เลือกเพลง +
-  <input type="file" id="file" accept="audio/*">
- </label>
-</div>
-<audio id="audio" loop></audio>
+</main>
 
 <script>
 /* SCENE SYSTEM */
@@ -512,48 +463,6 @@ function restart(){
  go(0);
 }
 
-/* MUSIC UPLOAD */
-const audio=document.getElementById('audio');
-const file=document.getElementById('file');
-const playButton=document.getElementById('play');
-const songname=document.getElementById('songname');
-const songstatus=document.getElementById('songstatus');
-let musicURL=null;
-
-file.addEventListener('change',()=>{
- const f=file.files[0];
- if(!f)return;
- if(musicURL)URL.revokeObjectURL(musicURL);
- musicURL=URL.createObjectURL(f);
- audio.src=musicURL;
- songname.textContent=f.name;
- songstatus.textContent='พร้อมเล่นเพลงประกอบของคุณ';
- playButton.textContent='▶';
- audio.play().then(()=>{
-  playButton.textContent='Ⅱ';
-  songstatus.textContent='กำลังเล่นเพลงประกอบ';
- }).catch(()=>{
-  songstatus.textContent='กดปุ่มเล่นเพื่อเริ่มเพลง';
- });
-});
-function togglePlay(){
- if(!audio.src){
-  songstatus.textContent='กรุณาเลือกไฟล์เพลงก่อน';
-  return;
- }
- if(audio.paused){
-  audio.play().then(()=>{
-   playButton.textContent='Ⅱ';
-   songstatus.textContent='กำลังเล่นเพลงประกอบ';
-  }).catch(()=>{});
- }else{
-  audio.pause();
-  playButton.textContent='▶';
-  songstatus.textContent='หยุดเพลงชั่วคราว';
- }
-}
-audio.addEventListener('ended',()=>playButton.textContent='▶');
-
 /* GOLD & PINK PARTICLES */
 const canvas=document.getElementById('universe');
 const ctx=canvas.getContext('2d');
@@ -590,7 +499,8 @@ function render(){
  requestAnimationFrame(render);
 }
 addEventListener('resize',resize);
-resize();render();
+resize();
+render();
 </script>
 </body>
 </html>
