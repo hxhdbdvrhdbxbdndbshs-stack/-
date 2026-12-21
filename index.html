@@ -3,9 +3,10 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080b14">
 <title>FIRST LOVE, SECRETLY</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
@@ -16,190 +17,503 @@
  --cream:#f6eee3;
  --muted:#aaa5a1;
 }
+
 *{box-sizing:border-box}
+
 body{
- margin:0;background:var(--bg);color:var(--cream);
- font-family:'Kanit',sans-serif;font-weight:300;
+ margin:0;
+ background:var(--bg);
+ color:var(--cream);
+ font-family:'Kanit',sans-serif;
+ font-weight:300;
  overflow:hidden;
 }
-button{font-family:inherit}
+
+button,input{font-family:inherit}
+
 #universe{
- position:fixed;inset:0;width:100%;height:100%;
- pointer-events:none;z-index:0;
+ position:fixed;
+ inset:0;
+ width:100%;
+ height:100%;
+ pointer-events:none;
+ z-index:0;
 }
+
 .film{
- position:fixed;inset:0;pointer-events:none;z-index:1;
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:1;
  opacity:.12;
  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");
 }
+
 .ambient{
- position:fixed;width:500px;height:500px;top:10%;left:50%;
+ position:fixed;
+ width:500px;
+ height:500px;
+ top:10%;
+ left:50%;
  transform:translateX(-50%);
  background:radial-gradient(circle,rgba(174,119,144,.13),transparent 70%);
- filter:blur(35px);pointer-events:none;
+ filter:blur(35px);
+ pointer-events:none;
 }
+
 .app{
- position:relative;z-index:2;width:min(100%,460px);
- height:100svh;margin:auto;padding:18px 23px 22px;
- display:flex;flex-direction:column;
+ position:relative;
+ z-index:2;
+ width:min(100%,460px);
+ height:100svh;
+ margin:auto;
+ padding:18px 23px 125px;
+ display:flex;
+ flex-direction:column;
 }
+
 header{
- display:flex;justify-content:space-between;align-items:center;
- padding:7px 0 15px;border-bottom:1px solid #ffffff18;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:7px 0 15px;
+ border-bottom:1px solid #ffffff18;
+ flex-shrink:0;
 }
+
 .logo{
  font:14px 'Playfair Display',serif;
- letter-spacing:2px;color:var(--gold);
+ letter-spacing:2px;
+ color:var(--gold);
 }
-.counter{font-size:10px;letter-spacing:2px;color:#999}
-.progress{height:2px;background:#ffffff17;margin-top:13px}
+
+.counter{
+ font-size:10px;
+ letter-spacing:2px;
+ color:#999;
+}
+
+.progress{
+ height:2px;
+ background:#ffffff17;
+ margin-top:13px;
+ flex-shrink:0;
+}
+
 .progress div{
- width:0;height:100%;
+ width:0;
+ height:100%;
  background:linear-gradient(90deg,#c58caa,#f3d8a3);
  transition:width .8s;
 }
+
 .scene{
- display:none;flex:1;min-height:0;overflow-y:auto;
- scrollbar-width:none;flex-direction:column;
- justify-content:center;padding:22px 0;
+ display:none;
+ flex:1;
+ min-height:0;
+ overflow-y:auto;
+ scrollbar-width:none;
+ flex-direction:column;
+ justify-content:center;
+ padding:22px 0;
  animation:show 1s ease both;
 }
+
 .scene::-webkit-scrollbar{display:none}
 .scene.active{display:flex}
+
 @keyframes show{
  from{opacity:0;transform:translateY(22px);filter:blur(7px)}
  to{opacity:1;transform:translateY(0);filter:blur(0)}
 }
+
 .kicker{
- color:var(--gold);font-size:9px;
- letter-spacing:3.5px;margin-bottom:21px;
+ color:var(--gold);
+ font-size:9px;
+ letter-spacing:3.5px;
+ margin-bottom:21px;
 }
-h1,h2{font-family:'Playfair Display',serif;font-weight:400;margin:0}
-h1{font-size:clamp(45px,12vw,65px);line-height:1.08}
-h2{font-size:35px;line-height:1.25;margin-bottom:19px}
+
+h1,h2{
+ font-family:'Playfair Display',serif;
+ font-weight:400;
+ margin:0;
+}
+
+h1{
+ font-size:clamp(45px,12vw,65px);
+ line-height:1.08;
+}
+
+h2{
+ font-size:35px;
+ line-height:1.25;
+ margin-bottom:19px;
+}
+
 h1 em,h2 em{color:var(--pink)}
-p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
-.center{text-align:center;align-items:center}
+
+p{
+ font-size:14px;
+ line-height:2;
+ color:#c4bdba;
+ margin:0 0 15px;
+}
+
+.center{
+ text-align:center;
+ align-items:center;
+}
+
 .center p{max-width:320px}
-.rule{width:45px;height:1px;background:var(--gold);margin:23px 0}
+
+.rule{
+ width:45px;
+ height:1px;
+ background:var(--gold);
+ margin:23px 0;
+}
+
 .center .rule{margin:24px auto}
 .gold{color:var(--gold)}
+
 .btn{
- width:100%;padding:15px 17px;margin-top:11px;
+ width:100%;
+ padding:15px 17px;
+ margin-top:11px;
  border:1px solid #d8bd8b88;
- background:transparent;color:var(--cream);
- font-size:12px;letter-spacing:1px;
- cursor:pointer;transition:.3s;
+ background:transparent;
+ color:var(--cream);
+ font-size:12px;
+ letter-spacing:1px;
+ cursor:pointer;
+ transition:.3s;
 }
+
 .btn.primary{
- color:#16121a;border:0;
+ color:#16121a;
+ border:0;
  background:linear-gradient(110deg,#c99c82,#f2d9b0,#d9abc0);
- background-size:200%;font-weight:400;
+ background-size:200%;
+ font-weight:400;
 }
+
 .btn:active{transform:scale(.97)}
 .btn:hover{background-position:right}
+
 .planet{
- width:175px;height:175px;border-radius:50%;
- margin:0 auto 35px;position:relative;
- background:
- radial-gradient(circle at 30% 25%,#f9e2d1,#d7aab3 12%,#705d77 42%,#11182a 75%);
+ width:175px;
+ height:175px;
+ border-radius:50%;
+ margin:0 auto 35px;
+ position:relative;
+ background:radial-gradient(circle at 30% 25%,#f9e2d1,#d7aab3 12%,#705d77 42%,#11182a 75%);
  box-shadow:0 0 75px #d5a5bd24,inset -25px -25px 40px #080b14;
 }
+
 .planet:after{
- content:"";position:absolute;inset:-17px;border:1px solid #e4c69a55;
- border-radius:50%;transform:rotateX(65deg);
+ content:"";
+ position:absolute;
+ inset:-17px;
+ border:1px solid #e4c69a55;
+ border-radius:50%;
+ transform:rotateX(65deg);
 }
+
 .photo{
- width:100%;height:175px;margin:8px 0 20px;
- position:relative;overflow:hidden;
+ width:100%;
+ height:175px;
+ margin:8px 0 20px;
+ position:relative;
+ overflow:hidden;
  border:1px solid #e0c69a44;
  background:
  linear-gradient(180deg,transparent,#090b13dd),
  radial-gradient(ellipse at 50% 100%,#a36b70,#37354c 45%,#101522 80%);
 }
+
 .photo .sun{
- position:absolute;width:95px;height:95px;border-radius:50%;
- top:25px;left:50%;transform:translateX(-50%);
+ position:absolute;
+ width:95px;
+ height:95px;
+ border-radius:50%;
+ top:25px;
+ left:50%;
+ transform:translateX(-50%);
  background:radial-gradient(circle,#fff0d3,#dfb58b 55%,#be8b86);
  box-shadow:0 0 55px #e6c39c88;
 }
+
 .photo .horizon{
- position:absolute;bottom:-45px;left:-10%;width:120%;height:100px;
- border-radius:50%;background:#121827;
+ position:absolute;
+ bottom:-45px;
+ left:-10%;
+ width:120%;
+ height:100px;
+ border-radius:50%;
+ background:#121827;
 }
+
 .photo .silhouette{
- position:absolute;bottom:23px;left:50%;
- width:13px;height:45px;background:#080b13;border-radius:8px;
+ position:absolute;
+ bottom:23px;
+ left:50%;
+ width:13px;
+ height:45px;
+ background:#080b13;
+ border-radius:8px;
  box-shadow:22px 7px 0 -2px #080b13;
 }
+
 .card{
  border:1px solid #ffffff24;
  background:linear-gradient(140deg,#ffffff0c,#ffffff02);
- padding:17px;margin:11px 0;
+ padding:17px;
+ margin:11px 0;
  box-shadow:0 15px 40px #0005;
 }
-.card small{font-size:9px;letter-spacing:2px;color:var(--gold)}
+
+.card small{
+ font-size:9px;
+ letter-spacing:2px;
+ color:var(--gold);
+}
+
 .card p{margin:8px 0 0}
+
 .chat{
- background:#ffffff09;border:1px solid #ffffff16;
- padding:15px;margin:12px 0;border-radius:3px;
+ background:#ffffff09;
+ border:1px solid #ffffff16;
+ padding:15px;
+ margin:12px 0;
+ border-radius:3px;
 }
-.chat small{font-size:9px;color:var(--pink);letter-spacing:2px}
+
+.chat small{
+ font-size:9px;
+ color:var(--pink);
+ letter-spacing:2px;
+}
+
 .chat p{margin:8px 0 0}
+
 .bubble{
- max-width:85%;padding:13px 16px;margin:12px 0;
+ max-width:85%;
+ padding:13px 16px;
+ margin:12px 0;
  border-radius:14px 14px 14px 3px;
- background:#252635;color:#eee1db;
- font-size:13px;line-height:1.8;
+ background:#252635;
+ color:#eee1db;
+ font-size:13px;
+ line-height:1.8;
 }
+
 .bubble.me{
- margin-left:auto;border-radius:14px 14px 3px 14px;
- background:#614b60;color:#fff0e9;
+ margin-left:auto;
+ border-radius:14px 14px 3px 14px;
+ background:#614b60;
+ color:#fff0e9;
 }
-.options{width:100%;margin-top:10px}
+
+.options{
+ width:100%;
+ margin-top:10px;
+}
+
 .choice{
- padding:16px;margin:10px 0;
- border:1px solid #ffffff25;background:#ffffff06;
- color:#e5dcd3;font-size:13px;cursor:pointer;
+ padding:16px;
+ margin:10px 0;
+ border:1px solid #ffffff25;
+ background:#ffffff06;
+ color:#e5dcd3;
+ font-size:13px;
+ cursor:pointer;
  transition:.3s;
 }
-.choice:hover{border-color:var(--pink);background:#e6b8c610}
+
+.choice:hover{
+ border-color:var(--pink);
+ background:#e6b8c610;
+}
+
 .envelope{
- position:relative;width:190px;height:120px;
+ position:relative;
+ width:190px;
+ height:120px;
  margin:15px auto 25px;
  background:linear-gradient(140deg,#f0d8b4,#b68d72);
  box-shadow:0 15px 50px #0008;
- cursor:pointer;transition:.6s;
+ cursor:pointer;
+ transition:.6s;
 }
+
 .envelope:before{
- content:"";position:absolute;inset:0;
- background:#d2b18e;clip-path:polygon(0 0,100% 0,50% 60%);
+ content:"";
+ position:absolute;
+ inset:0;
+ background:#d2b18e;
+ clip-path:polygon(0 0,100% 0,50% 60%);
 }
+
 .envelope:after{
- content:"♥";position:absolute;left:calc(50% - 10px);
- top:43px;color:#9b6276;font-size:20px;
+ content:"♥";
+ position:absolute;
+ left:calc(50% - 10px);
+ top:43px;
+ color:#9b6276;
+ font-size:20px;
 }
-.envelope.open{transform:scale(.9);opacity:.3}
+
+.envelope.open{
+ transform:scale(.9);
+ opacity:.3;
+}
+
 .letter{
- background:#f0e4d0;color:#493a35;
- padding:23px;text-align:left;
+ background:#f0e4d0;
+ color:#493a35;
+ padding:23px;
+ text-align:left;
  box-shadow:0 15px 55px #0009;
  animation:show 1s;
 }
+
 .letter h3{
  font:italic 25px 'Playfair Display';
- color:#9b6276;margin:0 0 18px;
+ color:#9b6276;
+ margin:0 0 18px;
 }
-.letter p{color:#554842;font-size:13px;line-height:1.9}
+
+.letter p{
+ color:#554842;
+ font-size:13px;
+ line-height:1.9;
+}
+
 .signature{
- text-align:right;font:italic 20px 'Playfair Display';
- color:#a16e7d;margin-top:20px;
+ text-align:right;
+ font:italic 20px 'Playfair Display';
+ color:#a16e7d;
+ margin-top:20px;
 }
+
 .bigquote{
  font:italic 24px/1.6 'Playfair Display';
- color:#eac8d1;margin:15px 0;
+ color:#eac8d1;
+ margin:15px 0;
 }
-.footer{font-size:9px;letter-spacing:3px;color:#8b8180;margin-top:20px}
+
+.footer{
+ font-size:9px;
+ letter-spacing:3px;
+ color:#8b8180;
+ margin-top:20px;
+}
+
+/* MUSIC PLAYER */
+
+.musicbar{
+ position:fixed;
+ z-index:10;
+ bottom:0;
+ left:50%;
+ transform:translateX(-50%);
+ width:min(100%,460px);
+ padding:13px 20px calc(13px + env(safe-area-inset-bottom));
+ background:linear-gradient(180deg,#171522f2,#0b0c16);
+ border-top:1px solid #dfc28c44;
+ box-shadow:0 -10px 35px #0008;
+}
+
+.music-top{
+ display:flex;
+ align-items:center;
+ gap:12px;
+}
+
+.album{
+ width:43px;
+ height:43px;
+ flex-shrink:0;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:radial-gradient(circle,#f4d5b0,#956b7c 55%,#30243d);
+ box-shadow:0 0 18px #d9abc044;
+ font-size:18px;
+}
+
+.album.playing{
+ animation:spin 7s linear infinite;
+}
+
+@keyframes spin{
+ to{transform:rotate(360deg)}
+}
+
+.song-info{
+ flex:1;
+ min-width:0;
+}
+
+.song-name{
+ font-size:12px;
+ color:#f5e6d5;
+ white-space:nowrap;
+ overflow:hidden;
+ text-overflow:ellipsis;
+}
+
+.song-sub{
+ font-size:9px;
+ color:#a59aa2;
+ margin-top:3px;
+}
+
+.play-btn{
+ width:40px;
+ height:40px;
+ border-radius:50%;
+ border:1px solid #dfc28c88;
+ background:#dfc28c;
+ color:#17121a;
+ font-size:16px;
+ cursor:pointer;
+ flex-shrink:0;
+}
+
+.music-progress{
+ display:flex;
+ align-items:center;
+ gap:9px;
+ margin-top:9px;
+ font-size:9px;
+ color:#aaa;
+}
+
+.music-progress input{
+ flex:1;
+ min-width:0;
+ accent-color:#dfc28c;
+ height:3px;
+}
+
+.volume-row{
+ display:flex;
+ align-items:center;
+ gap:8px;
+ margin-top:6px;
+ font-size:10px;
+ color:#a99da2;
+}
+
+.volume-row input{
+ width:75px;
+ accent-color:#dfc28c;
+ height:3px;
+}
+
 @media(max-height:700px){
  .scene{justify-content:flex-start}
  .planet{width:115px;height:115px;margin-bottom:20px}
@@ -208,6 +522,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 }
 </style>
 </head>
+
 <body>
 
 <canvas id="universe"></canvas>
@@ -215,11 +530,15 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 <div class="ambient"></div>
 
 <main class="app">
+
 <header>
  <div class="logo">FIRST LOVE, SECRETLY</div>
  <div class="counter" id="counter">00 / 11</div>
 </header>
-<div class="progress"><div id="progress"></div></div>
+
+<div class="progress">
+ <div id="progress"></div>
+</div>
 
 <section class="scene active center" id="s0">
  <div class="planet"></div>
@@ -235,7 +554,11 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 <section class="scene" id="s1">
  <div class="kicker">CHAPTER 01 — THE FIRST DAY</div>
  <h2>วันแรกที่ได้เจอ</h2>
- <div class="photo"><div class="sun"></div><div class="horizon"></div><div class="silhouette"></div></div>
+ <div class="photo">
+  <div class="sun"></div>
+  <div class="horizon"></div>
+  <div class="silhouette"></div>
+ </div>
  <p>ตอนนั้นก็เป็นแค่วันธรรมดาวันหนึ่ง</p>
  <p>เราเดินเข้าห้องเรียน ทำทุกอย่างเหมือนที่เคยทำ แต่มีบางอย่างที่ทำให้วันนั้นไม่เหมือนเดิม</p>
  <p>เราได้เห็นใครบางคน...</p>
@@ -248,9 +571,18 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <h2>แอบมองอยู่บ่อย ๆ</h2>
  <p>เวลาอยู่ในห้องเรียน เราก็ทำเหมือนกำลังตั้งใจเรียน</p>
  <p>แต่บางครั้งสายตาก็เผลอมองไปทางเดิมโดยไม่รู้ตัว</p>
- <div class="card"><small>08:15 AM — CLASSROOM</small><p>เขากำลังคุยกับเพื่อนแล้วหัวเราะ เราก็เผลอยิ้มตาม</p></div>
- <div class="card"><small>12:30 PM — LUNCH BREAK</small><p>เห็นเขาเดินผ่านโรงอาหาร แค่ได้เห็นก็ทำให้วันนั้นดีขึ้น</p></div>
- <div class="card"><small>04:00 PM — AFTER SCHOOL</small><p>บางวันก็แอบหวังว่าจะได้เดินกลับทางเดียวกัน</p></div>
+ <div class="card">
+  <small>08:15 AM — CLASSROOM</small>
+  <p>เขากำลังคุยกับเพื่อนแล้วหัวเราะ เราก็เผลอยิ้มตาม</p>
+ </div>
+ <div class="card">
+  <small>12:30 PM — LUNCH BREAK</small>
+  <p>เห็นเขาเดินผ่านโรงอาหาร แค่ได้เห็นก็ทำให้วันนั้นดีขึ้น</p>
+ </div>
+ <div class="card">
+  <small>04:00 PM — AFTER SCHOOL</small>
+  <p>บางวันก็แอบหวังว่าจะได้เดินกลับทางเดียวกัน</p>
+ </div>
  <button class="btn primary" onclick="go(3)">แล้วก็มีวันหนึ่ง... →</button>
 </section>
 
@@ -322,6 +654,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
  <p>มีบางประโยคที่เราเก็บไว้นานแล้ว</p>
  <div class="envelope" id="envelope" onclick="openLetter()"></div>
  <p class="gold" id="hint">แตะที่ซองจดหมายเพื่อเปิดอ่าน</p>
+
  <div class="letter" id="letter" style="display:none">
   <h3>ถึงเธอ...</h3>
   <p>เราไม่รู้ว่าเธอจะเคยสังเกตไหม ว่ามีคนคนหนึ่งแอบยิ้มทุกครั้งที่ได้คุยกับเธอ</p>
@@ -330,6 +663,7 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
   <p>ไม่รู้ว่าอนาคตจะเป็นยังไง แต่ตอนนี้เราดีใจนะที่ได้รู้จักเธอ</p>
   <div class="signature">จากคนที่แอบชอบเธอ</div>
  </div>
+
  <button class="btn primary" id="letterButton" style="display:none" onclick="go(9)">หน้าต่อไป →</button>
 </section>
 
@@ -367,140 +701,397 @@ p{font-size:14px;line-height:2;color:#c4bdba;margin:0 0 15px}
 
 </main>
 
+<!-- MUSIC PLAYER -->
+
+<div class="musicbar">
+
+ <div class="music-top">
+
+  <div class="album" id="album">♫</div>
+
+  <div class="song-info">
+   <div class="song-name" id="songName">Our Little Song</div>
+   <div class="song-sub" id="songStatus">FIRST LOVE, SECRETLY</div>
+  </div>
+
+  <button class="play-btn" id="playBtn" aria-label="เล่นเพลง">▶</button>
+
+ </div>
+
+ <div class="music-progress">
+  <span id="currentTime">0:00</span>
+  <input type="range" id="seekBar" min="0" max="100" value="0">
+  <span id="duration">0:00</span>
+ </div>
+
+ <div class="volume-row">
+  <span>VOL</span>
+  <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7">
+  <span id="volumeText">70%</span>
+ </div>
+
+ <audio id="audio" preload="metadata" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+ </audio>
+
+</div>
+
+
 <script>
-/* SCENE SYSTEM */
-let current=0;
-const scenes=[...document.querySelectorAll('.scene')];
-const progress=document.getElementById('progress');
-const counter=document.getElementById('counter');
-const total=11;
-const labels=[
-'00 / 11','01 / 11','02 / 11','03 / 11',
-'04 / 11','05 / 11','06 / 11','07 / 11',
-'08 / 11','09 / 11','10 / 11','11 / 11'
-];
+/* =================================
+   FIRST LOVE, SECRETLY
+   MAIN STORY ENGINE
+================================= */
 
-function go(n){
- scenes[current].classList.remove('active');
- current=n;
- scenes[n].classList.remove('active');
- void scenes[n].offsetWidth;
- scenes[n].classList.add('active');
- scenes[n].scrollTop=0;
- progress.style.width=(n/total*100)+'%';
- counter.textContent=labels[n];
- if(n===4)typeText();
- if(n===5)typeDraft();
- window.scrollTo({top:0,behavior:'smooth'});
+let currentScene = 0;
+let selectedChoice = -1;
+
+const totalScenes = 11;
+
+function go(number){
+ const oldScene = document.querySelector('.scene.active');
+ const newScene = document.getElementById('s' + number);
+
+ if(!newScene) return;
+
+ if(oldScene){
+  oldScene.classList.remove('active');
+ }
+
+ newScene.classList.add('active');
+
+ currentScene = number;
+
+ document.getElementById('counter').textContent =
+  String(number).padStart(2,'0') + ' / ' + totalScenes;
+
+ document.getElementById('progress').style.width =
+  (number / totalScenes * 100) + '%';
+
+ if(number === 4){
+  typeText(
+   'typed',
+   'วันนี้สนุกดีนะ ไว้คุยกันอีก :)',
+   55
+  );
+ }
+
+ if(number === 5){
+  typeText(
+   'draft',
+   'เรามีอะไรอยากบอกเธอมานานแล้ว...',
+   65
+  );
+ }
+
+ if(number === 7){
+  createStars();
+ }
+
+ window.scrollTo(0,0);
 }
 
-/* CHOICES */
-let firstChoice=0;
-function pick(n){
- firstChoice=n;
- const messages=[
- 'ถึงจะเขินแค่ไหน เราก็ยังอยากเก็บรอยยิ้มเล็ก ๆ นั้นไว้',
- 'บางทีความรู้สึกดี ๆ ก็ทำให้เราพูดไม่ออกจริง ๆ',
- 'ความกล้าอาจไม่ได้เกิดขึ้นทันที แต่เราเริ่มเรียนรู้ที่จะซื่อสัตย์กับหัวใจ'
- ];
- document.getElementById('personal').textContent=messages[n];
- go(7);
+function typeText(id,text,speed){
+ const element = document.getElementById(id);
+ if(!element) return;
+
+ element.textContent = '';
+
+ let index = 0;
+
+ const timer = setInterval(()=>{
+  element.textContent += text.charAt(index);
+  index++;
+
+  if(index >= text.length){
+   clearInterval(timer);
+  }
+ },speed);
 }
-function ending(n){
- const data=[
- ['A LITTLE MEMORY',
- 'บางคนอาจเป็นเพียงความทรงจำในช่วงวัยหนึ่ง แต่ความรู้สึกดี ๆ ที่เกิดขึ้นก็มีคุณค่าในตัวมันเอง',
- '“ดีใจนะ ที่ครั้งหนึ่งเราเคยได้รู้จักกัน”'],
- ['MAYBE SOMEDAY',
- 'ถ้าวันหนึ่งคุณพร้อม การพูดความรู้สึกออกไปอย่างจริงใจและเคารพคำตอบของอีกฝ่ายก็เป็นเรื่องที่สวยงาม',
- '“บางครั้งความกล้าก็เริ่มจากคำง่าย ๆ”'],
- ['TAKE YOUR TIME',
- 'ไม่ต้องรีบร้อน ให้เวลากับการทำความรู้จักกัน และอย่าลืมใช้ชีวิตของตัวเองให้มีความสุขด้วย',
- '“ทุกความรู้สึกมีเวลาที่เหมาะสมของมัน”']
- ];
- document.getElementById('endingTitle').textContent=data[n][0];
- document.getElementById('endingText').textContent=data[n][1];
- document.getElementById('endingQuote').textContent=data[n][2];
+
+/* =================================
+   CHOICE SYSTEM
+================================= */
+
+function pick(choice){
+ selectedChoice = choice;
+
+ const choices = document.querySelectorAll('#s6 .choice');
+
+ choices.forEach((item,index)=>{
+  item.style.borderColor =
+   index === choice ? '#dfc28c' : '#ffffff25';
+
+  item.style.background =
+   index === choice ? '#dfc28c18' : '#ffffff06';
+ });
+
+ setTimeout(()=>{
+  go(7);
+ },450);
+}
+
+/* =================================
+   LETTER OPENING
+================================= */
+
+function openLetter(){
+ const envelope = document.getElementById('envelope');
+ const letter = document.getElementById('letter');
+ const hint = document.getElementById('hint');
+ const button = document.getElementById('letterButton');
+
+ if(letter.style.display === 'block') return;
+
+ envelope.classList.add('open');
+
+ setTimeout(()=>{
+  envelope.style.display = 'none';
+  hint.style.display = 'none';
+  letter.style.display = 'block';
+  button.style.display = 'block';
+ },500);
+}
+
+/* =================================
+   ENDING SYSTEM
+================================= */
+
+function ending(choice){
+
+ const title = document.getElementById('endingTitle');
+ const text = document.getElementById('endingText');
+ const quote = document.getElementById('endingQuote');
+
+ if(choice === 0){
+  title.innerHTML = 'A BEAUTIFUL MEMORY';
+
+  text.textContent =
+   'บางคนอาจเข้ามาในชีวิตเพียงช่วงเวลาหนึ่ง แต่ความทรงจำดี ๆ ที่เกิดขึ้นก็มีความหมายเสมอ';
+
+  quote.textContent =
+   '“บางความรู้สึกไม่จำเป็นต้องมีคำตอบ”';
+ }
+
+ else if(choice === 1){
+  title.innerHTML = 'ONE DAY, MAYBE';
+
+  text.textContent =
+   'ถ้าวันหนึ่งคุณพร้อม และมีโอกาสที่เหมาะสม คุณอาจลองบอกความรู้สึกอย่างจริงใจ โดยเปิดพื้นที่ให้เขาเลือกได้อย่างสบายใจ';
+
+  quote.textContent =
+   '“ความกล้า อาจเริ่มจากประโยคสั้น ๆ”';
+ }
+
+ else{
+  title.innerHTML = 'TAKE YOUR TIME';
+
+  text.textContent =
+   'ค่อย ๆ ทำความรู้จักกันไป ไม่ต้องเร่งรีบ ความสัมพันธ์ที่ดีควรเกิดจากความเต็มใจของทั้งสองคน';
+
+  quote.textContent =
+   '“บางเรื่องราว สวยงามเมื่อเราให้เวลา”';
+ }
+
  go(10);
 }
 
-/* LETTER */
-function openLetter(){
- document.getElementById('envelope').classList.add('open');
- document.getElementById('hint').style.display='none';
- document.getElementById('letter').style.display='block';
- document.getElementById('letterButton').style.display='block';
-}
+/* =================================
+   RESTART
+================================= */
 
-/* TYPING EFFECT */
-function typeText(){
- const el=document.getElementById('typed');
- const msg='วันนี้ทำอะไรอยู่ เราแค่อยากคุยด้วยนิดหน่อย';
- el.textContent='';
- let i=0;
- const timer=setInterval(()=>{
-  if(current!==4){clearInterval(timer);return}
-  el.textContent+=msg[i++]||'';
-  if(i>=msg.length)clearInterval(timer);
- },75);
-}
-function typeDraft(){
- const el=document.getElementById('draft');
- const msg='จริง ๆ แล้วเรามีเรื่องอยากบอกเธอมานานแล้ว...';
- el.textContent='';
- let i=0;
- const timer=setInterval(()=>{
-  if(current!==5){clearInterval(timer);return}
-  el.textContent+=msg[i++]||'';
-  if(i>=msg.length)clearInterval(timer);
- },80);
-}
 function restart(){
+ const scenes = document.querySelectorAll('.scene');
+
+ scenes.forEach(scene=>{
+  scene.classList.remove('active');
+ });
+
+ document.getElementById('s0').classList.add('active');
+
+ currentScene = 0;
+
+ document.getElementById('counter').textContent = '00 / 11';
+ document.getElementById('progress').style.width = '0%';
+
+ document.getElementById('envelope').style.display = 'block';
  document.getElementById('envelope').classList.remove('open');
- document.getElementById('hint').style.display='';
- document.getElementById('letter').style.display='none';
- document.getElementById('letterButton').style.display='none';
- go(0);
+
+ document.getElementById('hint').style.display = 'block';
+ document.getElementById('letter').style.display = 'none';
+ document.getElementById('letterButton').style.display = 'none';
+
+ selectedChoice = -1;
+
+ document.querySelectorAll('#s6 .choice').forEach(item=>{
+  item.style.borderColor = '#ffffff25';
+  item.style.background = '#ffffff06';
+ });
 }
 
-/* GOLD & PINK PARTICLES */
-const canvas=document.getElementById('universe');
-const ctx=canvas.getContext('2d');
-let particles=[];
-function resize(){
- canvas.width=innerWidth*devicePixelRatio;
- canvas.height=innerHeight*devicePixelRatio;
- ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
- particles=Array.from({length:110},()=>({
-  x:Math.random()*innerWidth,
-  y:Math.random()*innerHeight,
-  r:Math.random()*1.5+.2,
-  v:Math.random()*.35+.05,
-  a:Math.random(),
-  t:Math.random()*6.28,
-  color:Math.random()>.65?'pink':'gold'
- }));
+/* =================================
+   MUSIC PLAYER
+================================= */
+
+const audio = document.getElementById('audio');
+const playBtn = document.getElementById('playBtn');
+const album = document.getElementById('album');
+const songStatus = document.getElementById('songStatus');
+const seekBar = document.getElementById('seekBar');
+const volume = document.getElementById('volume');
+
+audio.volume = 0.7;
+
+function formatTime(seconds){
+ if(!Number.isFinite(seconds)) return '0:00';
+
+ const minutes = Math.floor(seconds / 60);
+ const remaining = Math.floor(seconds % 60);
+
+ return minutes + ':' + String(remaining).padStart(2,'0');
 }
-function render(){
- ctx.clearRect(0,0,innerWidth,innerHeight);
- particles.forEach(p=>{
-  p.y-=p.v;
-  p.t+=.015;
-  p.x+=Math.sin(p.t)*.12;
-  if(p.y<0){p.y=innerHeight;p.x=Math.random()*innerWidth}
-  const alpha=.2+Math.abs(Math.sin(p.t))*.55;
+
+function updatePlayState(){
+ if(audio.paused){
+  playBtn.textContent = '▶';
+  album.classList.remove('playing');
+  songStatus.textContent = 'PAUSED · FIRST LOVE, SECRETLY';
+ }else{
+  playBtn.textContent = 'Ⅱ';
+  album.classList.add('playing');
+  songStatus.textContent = 'NOW PLAYING · FIRST LOVE, SECRETLY';
+ }
+}
+
+playBtn.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{
+   await audio.play();
+   updatePlayState();
+  }catch(error){
+   songStatus.textContent = 'ไม่พบไฟล์เพลง กรุณาตรวจสอบ music/song.mp3';
+  }
+ }else{
+  audio.pause();
+  updatePlayState();
+ }
+});
+
+audio.addEventListener('play',updatePlayState);
+audio.addEventListener('pause',updatePlayState);
+
+audio.addEventListener('loadedmetadata',()=>{
+ document.getElementById('duration').textContent =
+  formatTime(audio.duration);
+});
+
+audio.addEventListener('timeupdate',()=>{
+ if(Number.isFinite(audio.duration) && audio.duration > 0){
+  seekBar.value = (audio.currentTime / audio.duration) * 100;
+ }
+
+ document.getElementById('currentTime').textContent =
+  formatTime(audio.currentTime);
+});
+
+seekBar.addEventListener('input',()=>{
+ if(Number.isFinite(audio.duration)){
+  audio.currentTime = (seekBar.value / 100) * audio.duration;
+ }
+});
+
+volume.addEventListener('input',()=>{
+ audio.volume = Number(volume.value);
+
+ document.getElementById('volumeText').textContent =
+  Math.round(audio.volume * 100) + '%';
+});
+
+audio.addEventListener('error',()=>{
+ songStatus.textContent = 'ไม่สามารถโหลดเพลงได้';
+});
+
+/* =================================
+   STAR PARTICLES
+================================= */
+
+const canvas = document.getElementById('universe');
+const ctx = canvas.getContext('2d');
+
+let stars = [];
+let width = 0;
+let height = 0;
+
+function resizeCanvas(){
+ width = canvas.width = window.innerWidth;
+ height = canvas.height = window.innerHeight;
+
+ stars = [];
+
+ const amount = Math.min(
+  140,
+  Math.floor(width * height / 6500)
+ );
+
+ for(let i=0;i<amount;i++){
+  stars.push({
+   x:Math.random()*width,
+   y:Math.random()*height,
+   size:Math.random()*1.6 + .3,
+   alpha:Math.random(),
+   speed:Math.random()*.008 + .002
+  });
+ }
+}
+
+function drawStars(){
+ ctx.clearRect(0,0,width,height);
+
+ stars.forEach(star=>{
+  star.alpha += star.speed;
+
+  if(star.alpha > 1 || star.alpha < .15){
+   star.speed *= -1;
+  }
+
   ctx.beginPath();
-  ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-  ctx.fillStyle=p.color==='pink'
-   ?`rgba(238,178,199,${alpha})`
-   :`rgba(232,202,151,${alpha})`;
+  ctx.arc(star.x,star.y,star.size,0,Math.PI*2);
+
+  ctx.fillStyle =
+   'rgba(239,218,204,' + star.alpha + ')';
+
   ctx.fill();
  });
- requestAnimationFrame(render);
+
+ requestAnimationFrame(drawStars);
 }
-addEventListener('resize',resize);
-resize();
-render();
+
+function createStars(){
+ for(let i=0;i<15;i++){
+  stars.push({
+   x:Math.random()*width,
+   y:Math.random()*height,
+   size:Math.random()*2 + .5,
+   alpha:.8,
+   speed:.005
+  });
+ }
+}
+
+window.addEventListener('resize',resizeCanvas);
+
+resizeCanvas();
+drawStars();
+
+/* =================================
+   INITIALIZATION
+================================= */
+
+document.getElementById('counter').textContent = '00 / 11';
+document.getElementById('progress').style.width = '0%';
+
 </script>
+
 </body>
 </html>
+
